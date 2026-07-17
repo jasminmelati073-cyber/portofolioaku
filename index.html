@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Melati Astiani, Front-End Web Developer dan siswi SMK RPL." />
+  <title>Melati Astiani — Front-End Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="opening-screen" id="opening-screen" aria-label="Welcome screen">
+    <div class="opening-orb opening-orb-one"></div><div class="opening-orb opening-orb-two"></div>
+    <div class="opening-content">
+      <div class="opening-icons"><span><i class="fa-solid fa-code"></i></span><span><i class="fa-solid fa-user"></i></span><span><i class="fa-solid fa-laptop-code"></i></span></div>
+      <h1>Welcome To My<br/><strong>Portfolio Website</strong></h1>
+      <p><span></span> SMK RPL STUDENT</p>
+    </div>
+  </section>
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <div class="cursor-glow" id="cursor-glow"></div>
+  <div class="aurora aurora-one"></div><div class="aurora aurora-two"></div>
+  <div class="noise"></div><canvas id="particles"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Beranda Melati Astiani">Portofolio<span>.</span>Melati</a>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#portfolio">Project</a>
+        <a class="nav-contact" href="#contact">Contact <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-redesign container" id="home">
+      <div class="hero-copy hero-copy-redesign reveal-left">
+        <div class="hero-badge"><span class="hero-badge-avatar"><img src="jas.jpeg" alt="Melati Astiani" /></span><span class="hero-badge-text">SMK RPL STUDENT</span></div>
+        <p class="hero-greeting">Hi I'm</p>
+        <h1>Melati Astiani</h1>
+        <p class="hero-role">Siswa SMK Rekayasa Perangkat Lunak (RPL)<br/><strong>Aspiring Front-End Developer</strong></p>
+        <p class="hero-description">Saya adalah siswi SMK jurusan Rekayasa Perangkat Lunak (RPL) yang sedang belajar dan mengembangkan kemampuan di bidang teknologi serta pemrograman. Saya mempelajari pengembangan website, desain, basis data, dan berbagai teknologi lainnya sebagai bagian dari proses belajar saya.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary ripple" href="melati-astiani-cv.txt" download><i class="fa-solid fa-download"></i> Download CV</a>
+          <a class="btn btn-hero-outline" href="#portfolio">Explore My Projects <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="hero-photo-column reveal-right">
+        <div class="photo-glow photo-glow-cyan"></div><div class="photo-glow photo-glow-violet"></div>
+        <div class="profile-card-float">
+          <span class="card-particle card-particle-one"></span><span class="card-particle card-particle-two"></span><span class="card-particle card-particle-three"></span>
+        <article class="profile-card-modern">
+          <div class="profile-card-top"><div><strong>Melati Astiani</strong><span>Rekayasa Perangkat Lunak</span></div><i class="fa-solid fa-sparkles"></i></div>
+          <img class="hero-profile-photo" src="jas.jpeg" alt="Melati Astiani" />
+          <span class="card-spotlight" aria-hidden="true"></span>
+          <span class="card-shine" aria-hidden="true"></span>
+          <div class="profile-card-bottom"><div class="profile-card-user"><img src="jas.jpeg" alt="" /><div><strong>@haii_aku_jasmin</strong><small><i></i> Online</small></div></div><a href="#contact" aria-label="Hubungi Melati">Contact Me</a></div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section container" id="about">
+      <article class="about-showcase reveal">
+        <div class="about-copy">
+          <p class="about-label">01 — TENTANG SAYA</p>
+          <h2>TENTANG SAYA</h2>
+          <p>Halo! Saya Melati Astiani, siswi SMK jurusan Rekayasa Perangkat Lunak (RPL). Saat ini saya terus belajar dan mengembangkan kemampuan di bidang teknologi, seperti pengembangan website, desain, dan basis data. Saya juga mengerjakan berbagai proyek dan mengikuti Praktik Kerja Lapangan (PKL) sebagai bagian dari proses belajar untuk meningkatkan keterampilan dan pengalaman.</p>
+          <p>Dengan semangat belajar yang tinggi, saya terus mengembangkan keterampilan desain antarmuka dan teknologi web untuk menciptakan pengalaman digital yang bernilai.</p>
+          <div class="about-stats">
+            <div><strong data-count="3">0</strong><span>Project Finished</span></div>
+            <div><strong data-count="2">0</strong><span>Years of Learning</span></div>
+            <div><strong data-count="11">0</strong><span>Core Skills</span></div>
+          </div>
+          <small class="about-quote">Crafting with heart, growing with code.</small>
+        </div>
+        <div class="about-visual"><div class="about-orb about-orb-one"></div><div class="about-orb about-orb-two"></div><div class="about-photo-float"><div class="about-lanyard" aria-label="Tarik lanyard untuk mengayunkannya"><span class="lanyard-clip"></span></div><div class="about-photo-swing"><div class="about-photo-frame"><img src="mel.jpeg" alt="Melati Astiani sedang berada di luar ruangan" /><span class="about-photo-light"></span><div class="about-photo-meta"><i class="fa-solid fa-code"></i><span></span></div></div></div></div><div class="about-vertical-word">DESIGN · CODE · GROW</div></div>
+      </article>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container"><div class="section-heading reveal"><p class="section-kicker">02 — KEAHLIAN</p><h2>Teknologi<br/><em>Dan Tools Yang Saya Gunakan</em></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><i class="fa-brands fa-html5 html"></i><span>HTML5</span></article><article class="skill-card reveal"><i class="fa-brands fa-css3-alt css"></i><span>CSS3</span></article><article class="skill-card reveal"><i class="fa-brands fa-js js"></i><span>JavaScript</span></article><article class="skill-card reveal"><i class="fa-brands fa-php php"></i><span>PHP</span></article><article class="skill-card reveal"><i class="fa-solid fa-database mysql"></i><span>MySQL</span></article><article class="skill-card reveal"><i class="fa-brands fa-bootstrap bootstrap"></i><span>Bootstrap</span></article><article class="skill-card reveal"><i class="fa-solid fa-wind tailwind"></i><span>Tailwind CSS</span></article><article class="skill-card reveal"><i class="fa-brands fa-git-alt git"></i><span>Git</span></article><article class="skill-card reveal"><i class="fa-brands fa-github github"></i><span>GitHub</span></article><article class="skill-card reveal"><i class="fa-solid fa-code vs"></i><span>VS Code</span></article><article class="skill-card reveal"><i class="fa-brands fa-figma figma"></i><span>Figma</span></article>
+      </div></div>
+    </section>
+
+    <section class="section portfolio-section" id="portfolio"><div class="container"><div class="projects-heading reveal"><p class="section-kicker">03 — PROJEK</p><h2>Projek</h2><p>Beberapa projek yang telah saya kerjakan.</p></div>
+      <div class="portfolio-grid portfolio-grid-images">
+        <a class="project-card project-card-image reveal" href="https://www.figma.com/design/hZsgmIYvLWY1nRSp0z3HqB/Untitled?node-id=0-1&t=M4uU2ft6DXzv96lj-1" target="_blank" rel="noreferrer" aria-label="Buka Project 1 di tab baru"><div class="project-thumbnail"><img src="project1.png" alt="Tampilan Project 1" /><span class="project-spotlight"></span><span class="project-open">View Project <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div><div class="project-info"><h3>figma desain toko online</h3><p>Desain antarmuka toko online yang dibuat di Figma dengan fokus pada tampilan modern, responsif, dan pengalaman pengguna yang nyaman.</p><div class="tech-list"><span>Figma</span><span>UI/UX</span></div></div></a>
+        <a class="project-card project-card-image reveal" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="Buka Project 2 di tab baru"><div class="project-thumbnail"><img src="project2.png" alt="Tampilan Project 2" /><span class="project-spotlight"></span><span class="project-open">View Project <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div><div class="project-info"><h3>Website portofolio</h3><p>Website portfolio pribadi yang menampilkan profil, keahlian, project, dan informasi kontak dengan desain modern dan responsif.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></a>
+        <a class="project-card project-card-image reveal" href=" https://bejewelled-sunburst-b867e4.netlify.app/" target="_blank" rel="noreferrer" aria-label="Buka Project 3 di tab baru"><div class="project-thumbnail"><img src="project3.png" alt="Tampilan Project 3" /><span class="project-spotlight"></span><span class="project-open">View Project <i class="fa-solid fa-arrow-up-right-from-square"></i></span></div><div class="project-info"><h3>website toko minuman online</h3><p>Website toko minuman online yang menampilkan daftar produk, informasi menu, dan tampilan yang responsif untuk memudahkan pengguna.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></a>
+      </div></div>
+    </section>
+
+    <section class="section contact-section container" id="contact"><div class="contact-shell glass reveal"><div class="contact-copy"><p class="section-kicker">04 — HUBUNGI SAYA</p><h2>Silahkan <br/><em>Hubungi saya melalui kontak yang tersedia</em></h2><p>Saya senang mendengar ide baru, peluang kolaborasi, atau sekadar menyapa. Hubungi saya melalui kanal pilihan Anda.</p><div class="contact-links"><a href="https://wa.me/6288229760260" target="_blank" rel="noreferrer"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp<small>+62 882-2976-0260</small></span><b>→</b></a><a href="mailto:jasminmelati073@gmail.com"><i class="fa-solid fa-envelope"></i><span>Email<small>jasminmelati073@gmail.com</small></span><b>→</b></a><a href="https://github.com/jasminmelati073-cyber" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i><span>GitHub<small>github.com/jasminmelati073-cyber </small></span><b>→</b></a><a href="https://instagram.com/haii_aku_jasmin" target="_blank" rel="noreferrer"><i class="fa-brands fa-instagram"></i><span>Instagram<small>@haii_aku_jasmin</small></span><b>→</b></a></div></div>
+        <form class="contact-form" id="contact-form"><div class="input-group"><label for="name">Nama</label><input id="name" name="name" type="text" placeholder="Nama lengkap Anda" required /></div><div class="input-group"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="email@anda.com" required /></div><div class="input-group"><label for="message">Pesan</label><textarea id="message" name="message" rows="4" placeholder="Ceritakan ide Anda..." required></textarea></div><button class="btn btn-primary ripple" type="submit">Kirim Pesan <i class="fa-solid fa-paper-plane"></i></button><p class="form-note" id="form-note" aria-live="polite"></p></form></div></section>
+  </main>
+  <footer class="container"><a class="brand" href="#home">Melati<span>.</span>A</a><p>Designed &amp; built with <i class="fa-solid fa-heart"></i> by Melati Astiani · 2026</p><a href="#top">Back to top <i class="fa-solid fa-arrow-up"></i></a></footer>
+  <button class="back-to-top" id="back-to-top" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>

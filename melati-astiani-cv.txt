@@ -1,0 +1,15 @@
+MELATI ASTIANI
+Front-End Web Developer | Siswi SMK Rekayasa Perangkat Lunak
+
+PROFIL
+Pelajar RPL yang fokus membangun antarmuka web modern, responsif, dan mudah digunakan.
+
+KEAHLIAN
+HTML5, CSS3, JavaScript, PHP, MySQL, Bootstrap, Tailwind CSS, Git, GitHub, VS Code, Figma
+
+KONTAK
+Email: melati.astiani@example.com
+GitHub: github.com/melatiastiani
+Instagram: @melatiastiani
+
+Catatan: Perbarui informasi kontak dan pengalaman ini dengan data asli Anda sebelum dibagikan.
